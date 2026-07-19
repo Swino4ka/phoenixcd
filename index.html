@@ -969,28 +969,50 @@
     <script>
         // БАЗА ДАНИХ ДИСКІВ (DEFAULT_CDS). 
         // Примітка: Коли ти додаєш диски в адмінці, натисни кнопку "Експорт каталогу", копіюй код і замінюй цей масив!
-        const DEFAULT_CDS = [
-            {
-                id: "phx-1",
-                title: "Вогняне Відродження",
-                artist: "Phoenix Project",
-                price: 249,
-                coverType: "phoenix-fire",
-                tracklist: ["Резонанс", "Танець Іскри", "Попіл Минулого", "Світанок Вогню"],
-                imagePath: "", 
-                audioPath: ""  
-            },
-            {
-                id: "phx-2",
-                title: "Кібернетичні Хвилі",
-                artist: "Сінсей",
-                price: 249,
-                coverType: "cyber-sunset",
-                tracklist: ["Останній Термінал", "Мережевий Дрифт", "Матриця Заходу"],
-                imagePath: "",
-                audioPath: ""
-            }
-        ];
+const DEFAULT_CDS = [
+    {
+        "id": "phx-1",
+        "title": "Вогняне Відродження",
+        "artist": "Phoenix Project",
+        "price": 249,
+        "coverType": "phoenix-fire",
+        "tracklist": [
+            "Резонанс",
+            "Танець Іскри",
+            "Попіл Минулого",
+            "Світанок Вогню"
+        ],
+        "imagePath": "",
+        "audioPath": ""
+    },
+    {
+        "id": "phx-2",
+        "title": "Кібернетичні Хвилі",
+        "artist": "Сінсей",
+        "price": 249,
+        "coverType": "cyber-sunset",
+        "tracklist": [
+            "Останній Термінал",
+            "Мережевий Дрифт",
+            "Матриця Заходу"
+        ],
+        "imagePath": "",
+        "audioPath": ""
+    },
+    {
+        "id": "cd_1784453171656",
+        "title": "GAJ",
+        "artist": "KANYE WEST",
+        "price": 249,
+        "coverType": "deep-space",
+        "tracklist": [
+            "GAJ",
+            "flamer"
+        ],
+        "imagePath": "assets/images/GAJ1.png",
+        "audioPath": "assets/music/Boyfriend.mp3"
+    }
+];
 
         // Допоміжна функція для отримання стилів обкладинок (виправляє помилку ініціалізації)
         function getCoverStyles(coverType) {
