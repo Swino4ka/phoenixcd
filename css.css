@@ -1,0 +1,44 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0b0604;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(249, 115, 22, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(239, 68, 68, 0.08) 0%, transparent 40%);
+    background-attachment: fixed;
+}
+
+.heading-font {
+    font-family: 'Syne', sans-serif;
+}
+
+/* Кастомний скроллбар */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0604;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #27140c;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f97316;
+}
+
+/* Анімація обертання диска */
+@keyframes spin-cd {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animate-spin-cd {
+    animation: spin-cd 6s linear infinite;
+}
+
+.animate-spin-paused {
+    animation-play-state: paused;
+}
